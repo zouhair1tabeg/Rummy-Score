@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/images/portfolio_cover.jpg" alt="Rummy Score Portfolio Cover" width="100%" />
+</p>
+
 # 🃏 Rummy Score — Compteur de Score pour Rami
 
 Application mobile moderne, élégante et intuitive développée avec **Flutter** pour suivre, calculer et gérer facilement les scores des parties de cartes de **Rami** (Rummy) entre amis ou en famille.
